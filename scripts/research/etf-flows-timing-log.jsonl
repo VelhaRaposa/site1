@@ -1000,3 +1000,4 @@
 {"date":"2026-11-23","first_complete_at_utc":"2026-12-01T22:14:12.404993+00:00","first_complete_at_brt":"2026-12-01T19:14:12.404993-03:00","runs_to_complete":1,"changed_after_complete":false}
 {"date":"2026-12-01","first_complete_at_utc":"2026-12-03T03:26:17.663241+00:00","first_complete_at_brt":"2026-12-03T00:26:17.663241-03:00","runs_to_complete":2,"changed_after_complete":false}
 {"date":"2026-11-24","first_complete_at_utc":"2026-12-03T03:26:17.663241+00:00","first_complete_at_brt":"2026-12-03T00:26:17.663241-03:00","runs_to_complete":1,"changed_after_complete":false}
+{"date":"2026-12-02","first_complete_at_utc":"2026-12-04T04:57:59.568575+00:00","first_complete_at_brt":"2026-12-04T01:57:59.568575-03:00","runs_to_complete":2,"changed_after_complete":false}
