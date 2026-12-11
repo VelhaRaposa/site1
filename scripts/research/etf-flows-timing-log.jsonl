@@ -1022,3 +1022,4 @@
 {"date":"2026-11-06","first_complete_at_utc":"2026-11-19T12:29:46.799001+00:00","first_complete_at_brt":"2026-11-19T09:29:46.799001-03:00","runs_to_complete":1,"changed_after_complete":false}
 {"date":"2026-12-01","first_complete_at_utc":"2026-12-07T14:41:09.367709+00:00","first_complete_at_brt":"2026-12-07T11:41:09.367709-03:00","runs_to_complete":1,"changed_after_complete":false}
 {"date":"2026-12-04","first_complete_at_utc":"2026-12-07T14:41:09.367709+00:00","first_complete_at_brt":"2026-12-07T11:41:09.367709-03:00","runs_to_complete":1,"changed_after_complete":false}
+{"date":"2026-12-02","first_complete_at_utc":"2026-12-08T15:10:40.278237+00:00","first_complete_at_brt":"2026-12-08T12:10:40.278237-03:00","runs_to_complete":1,"changed_after_complete":false}
