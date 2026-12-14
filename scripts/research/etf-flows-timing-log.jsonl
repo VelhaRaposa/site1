@@ -1029,3 +1029,7 @@
 {"date":"2026-11-09","first_complete_at_utc":"2026-11-22T12:16:54.601350+00:00","first_complete_at_brt":"2026-11-22T09:16:54.601350-03:00","runs_to_complete":1,"changed_after_complete":false}
 {"date":"2026-12-09","first_complete_at_utc":"2026-12-10T19:13:47.037962+00:00","first_complete_at_brt":"2026-12-10T16:13:47.037962-03:00","runs_to_complete":2,"changed_after_complete":false}
 {"date":"2026-11-30","first_complete_at_utc":"2026-12-10T19:13:47.037962+00:00","first_complete_at_brt":"2026-12-10T16:13:47.037962-03:00","runs_to_complete":1,"changed_after_complete":false}
+{"date":"2026-11-10","first_complete_at_utc":"2026-11-23T14:01:03.717187+00:00","first_complete_at_brt":"2026-11-23T11:01:03.717187-03:00","runs_to_complete":1,"changed_after_complete":false}
+{"date":"2026-12-10","first_complete_at_utc":"2026-12-11T20:27:40.804796+00:00","first_complete_at_brt":"2026-12-11T17:27:40.804796-03:00","runs_to_complete":2,"changed_after_complete":false}
+{"date":"2026-12-01","first_complete_at_utc":"2026-12-11T20:27:40.804796+00:00","first_complete_at_brt":"2026-12-11T17:27:40.804796-03:00","runs_to_complete":1,"changed_after_complete":false}
+{"date":"2026-12-04","first_complete_at_utc":"2026-12-11T20:27:40.804796+00:00","first_complete_at_brt":"2026-12-11T17:27:40.804796-03:00","runs_to_complete":1,"changed_after_complete":false}
