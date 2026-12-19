@@ -1040,3 +1040,11 @@
 {"date":"2026-12-08","first_complete_at_utc":"2026-12-13T18:50:01.163229+00:00","first_complete_at_brt":"2026-12-13T15:50:01.163229-03:00","runs_to_complete":1,"changed_after_complete":false}
 {"date":"2026-12-09","first_complete_at_utc":"2026-12-14T20:25:32.213324+00:00","first_complete_at_brt":"2026-12-14T17:25:32.213324-03:00","runs_to_complete":1,"changed_after_complete":false}
 {"date":"2026-11-12","first_complete_at_utc":"2026-11-26T22:48:21.155934+00:00","first_complete_at_brt":"2026-11-26T19:48:21.155934-03:00","runs_to_complete":1,"changed_after_complete":false}
+{"date":"2026-12-14","first_complete_at_utc":"2026-12-17T17:03:05.029668+00:00","first_complete_at_brt":"2026-12-17T14:03:05.029668-03:00","runs_to_complete":5,"changed_after_complete":false}
+{"date":"2026-12-10","first_complete_at_utc":"2026-12-16T00:00:27.519257+00:00","first_complete_at_brt":"2026-12-15T21:00:27.519257-03:00","runs_to_complete":1,"changed_after_complete":true}
+{"date":"2026-12-15","first_complete_at_utc":"2026-12-17T17:03:05.029668+00:00","first_complete_at_brt":"2026-12-17T14:03:05.029668-03:00","runs_to_complete":4,"changed_after_complete":false}
+{"date":"2026-12-11","first_complete_at_utc":"2026-12-16T15:04:26.496516+00:00","first_complete_at_brt":"2026-12-16T12:04:26.496516-03:00","runs_to_complete":1,"changed_after_complete":true}
+{"date":"2026-12-16","first_complete_at_utc":"2026-12-17T17:03:05.029668+00:00","first_complete_at_brt":"2026-12-17T14:03:05.029668-03:00","runs_to_complete":3,"changed_after_complete":false}
+{"date":"2026-12-07","first_complete_at_utc":"2026-12-17T10:45:39.366652+00:00","first_complete_at_brt":"2026-12-17T07:45:39.366652-03:00","runs_to_complete":1,"changed_after_complete":true}
+{"date":"2026-12-08","first_complete_at_utc":"2026-12-17T10:45:39.366652+00:00","first_complete_at_brt":"2026-12-17T07:45:39.366652-03:00","runs_to_complete":1,"changed_after_complete":true}
+{"date":"2026-12-09","first_complete_at_utc":"2026-12-17T17:03:05.029668+00:00","first_complete_at_brt":"2026-12-17T14:03:05.029668-03:00","runs_to_complete":1,"changed_after_complete":false}
